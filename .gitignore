@@ -1,0 +1,4 @@
+*.exe
+*.test
+/example
+cmd/example/example
