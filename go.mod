@@ -3,7 +3,7 @@ module github.com/felipecrs/renovate-repro-go-source-url-vanity-import
 go 1.26.5
 
 require (
-	k8s.io/api v0.28.0
+	k8s.io/api v0.36.3
 	k8s.io/apimachinery v0.28.0
 	k8s.io/client-go v0.28.0
 )
